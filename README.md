@@ -55,4 +55,6 @@ Lower is better, **Bold** = fastest in row.
 
 ## License
 
-[MIT](./LICENSE)
+**@nktkas/webp** is licensed under the [MIT License](LICENSE).
+
+Copyright © 2026-present [nktkas](https://github.com/nktkas).
